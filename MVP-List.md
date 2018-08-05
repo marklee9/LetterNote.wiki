@@ -1,5 +1,5 @@
 # LetterNote
-LetterNote, a Evernote clone, is a web app thats allows users to create notes and organize them by `Notebook` and optional `Tag` features. The `Notebook` feature allows user to organize collection of notes into notebooks, and `Tag` feature lets users to add keywords to notes, making notes easier to find based on their shared keywords.
+LetterNote, an Evernote clone, is a web app thats allows users to create notes and organize them by `Notebook` and optional `Tag` features. The `Notebook` feature allows user to organize collection of notes into notebooks, and `Tag` feature lets users to add keywords to notes, making notes easier to find based on their shared keywords.
 
 ### 1. Hosting on Heroku (08/07/2018)
 
