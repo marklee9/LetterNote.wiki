@@ -20,12 +20,12 @@
 
 * `/notes`  - List of all `Notes` in chronological order
   * `/new`  - Creating new `Note`
-  * `/:note_id`   - Shows existing `Note`
+  * `/:noteId`   - Shows existing `Note`
 
 * `/notebooks`  - List of all `Notebooks` in alphabetical order
   * `/new` - Creating new `Notebook`
-  * `/:notebook_id/notes`   - Shows all the `Notes` of specific `Notebook`
+  * `/:notebookId/notes`   - Shows all the `Notes` of specific `Notebook`
 
 * `/tags`  - List of all `Tags` in alphabetical order
   * `/new`  - Creating new `Tag`
-  * `/tag_id/notes`   - Shows all the `Notes` with specific `Tag`
+  * `/tagId/notes`   - Shows all the `Notes` with specific `Tag`
