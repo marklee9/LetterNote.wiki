@@ -1,3 +1,8 @@
 Welcome to the LetterNote wiki!
 
-- [Home](../wiki/Schema)
+
+- [Backend Routes](../wiki/Backend-Routes)
+- [Frontend Routes](../wiki/Frontend-Routes)
+- [MVP List](../wiki/MVP-List)
+- [Sample State](../wiki/Sample-State)
+- [Schema](../wiki/Schema)
