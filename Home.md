@@ -1,3 +1,3 @@
 Welcome to the LetterNote wiki!
 
-- [Home](/Schema)
+- [Home](../wiki/Schema)
