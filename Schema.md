@@ -21,7 +21,7 @@
 | Column Name       | Data Type  | Details  |
 | ----------------- |:----------:| --------:|
 | `id`                | integer    | not null, **primary key** |
-| `title`             | string     | not null |
+| `title`             | text     | not null |
 | `body`              | string     |  |
 | `author_id`         | integer    | not null, indexed, **foreign_key** |
 | `notebook_id`       | integer    | not null, indexed, **foreign_key** |
