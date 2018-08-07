@@ -1,4 +1,4 @@
-## Welcome to the LetterNote wiki!
+## Welcome to LetterNote wiki!
 
 Click [here](#) for a live version.
 <br />
