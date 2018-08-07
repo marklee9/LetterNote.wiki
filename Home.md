@@ -1,5 +1,5 @@
 Welcome to the LetterNote wiki!
-[LIVE!](#)
+Click [here](#) for a live version.
 
 - [Backend Routes](../wiki/Backend-Routes)
 - [Frontend Routes](../wiki/Frontend-Routes)
