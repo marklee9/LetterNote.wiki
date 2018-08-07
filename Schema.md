@@ -45,7 +45,6 @@
 | `updated_at`        | datetime   | not null |
 
 - index on `:author_id`
-- index on `:title`
 - `author_id` references `user`
 
 <br/>
