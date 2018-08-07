@@ -116,6 +116,55 @@
       }
     },
 
+    tagings: {
+      1: {
+        id: 1,
+        tagId: 1,
+        noteId: 1
+      }
+      2: {
+        id: 2,
+        tagId: 1,
+        noteId: 5,
+      }
+      3: {
+        id: 3,
+        tagId: 2,
+        noteId: 2,
+      }
+      4: {
+        id: 4,
+        tagId: 2,
+        noteId: 3,
+      }
+      5: {
+        id: 5,
+        tagId: 2,
+        noteId: 4,
+      }
+      6: {
+        id: 6,
+        tagId: 3,
+        noteId: 4,
+      }
+      7: {
+        id: 7,
+        tagId: 4,
+        noteId: 2,
+      }
+      8: {
+        id: 8,
+        tagId: 4,
+        noteId: 3,
+      }
+      9: {
+        id: 9,
+        tagId: 5,
+        noteId: 6,
+      }
+    },
+  
+
   ui: {
     navBar: true/false,
     notesBar: true/false,
