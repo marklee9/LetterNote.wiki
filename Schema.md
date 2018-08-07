@@ -68,5 +68,6 @@
 | `created_at`        | datetime   | not null |
 | `updated_at`        | datetime   | not null |
 
+- index on `[:tag_id, :note_id], unique:true`
 - `tag_id` references `tag`
 - `note_id` references `note`
