@@ -1,6 +1,6 @@
 ## Welcome to LetterNote wiki!
 
-Click [here](#) for a live version.
+Click [here](https://letter-note.herokuapp.com/#/) for a live version.
 <br />
 
 ### Design Documents:
