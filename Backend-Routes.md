@@ -23,7 +23,6 @@
 * `POST /api/notebooks/` - creates a new `Note`
 * `GET /api/notebooks/:id` - returns specific `Notebook`
 * `GET /api/notebooks/:id/notes` - returns all `Notes` of specific `Notebook`
-* `PATCH /api/notebook/:id` - edit a `Notebook`
 * `DELETE /api/notebook/:id` - remove a `Notebook`
 
 ### **`tags`**
