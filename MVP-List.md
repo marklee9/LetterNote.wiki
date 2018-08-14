@@ -24,6 +24,7 @@ LetterNote, an Evernote clone, is a web app thats allows users to create notes a
 
 ### 4. Notebooks (08/12/2018, 2 days)
 * Logged in users can create `Notebooks`
+* Logged in users can delete `Notebooks`
 * Each `Notebook` can have many `Notes`
 * Smooth bug-free navigation
 * Adequate styling
